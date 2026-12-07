@@ -1,0 +1,12 @@
+.checkout-modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;z-index:2000;padding:1rem}
+.checkout-modal[hidden]{display:none}
+.checkout-box{position:relative;background:#fff;color:#222;border-radius:12px;max-width:440px;width:100%;padding:2rem;box-shadow:0 20px 50px rgba(0,0,0,.3);border-top:5px solid var(--primary-color,#f39c12)}
+.checkout-box h2{margin:0 0 .5rem;font-size:1.5rem}
+.checkout-box h2 .fa-check-circle{color:#27ae60}
+.checkout-resumo{margin-bottom:1.2rem;color:#555}
+.checkout-fechar{position:absolute;top:.6rem;right:.9rem;border:0;background:none;font-size:1.8rem;cursor:pointer;color:#888}
+#form-compra label{display:block;font-weight:600;margin:.8rem 0 .3rem}
+#form-compra input,#form-compra select{width:100%;padding:.7rem;border:1px solid #ccc;border-radius:8px;font-size:1rem}
+.checkout-enviar,.checkout-imprimir{width:100%;margin-top:1.4rem;border:0;cursor:pointer}
+.checkout-recibo{list-style:none;padding:0;margin:1rem 0;line-height:2}
+@media print{body>*:not(#modal-compra){display:none!important}.checkout-modal{position:static;background:none}.checkout-fechar,.checkout-imprimir{display:none}}
