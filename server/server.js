@@ -7,7 +7,7 @@ app.use(express.json({ limit: '20kb' }));
 
 app.use('/api', require('./routes/compras'));
 app.use('/', require('./routes/paginas'));
-app.use(express.static(path.join(__dirname, '..')));   // serve o site (index.html, pacotes.html...)
+app.use(express.static(path.join(__dirname, '..', 'public')));   // serve o site (index.html, pacotes.html...)
 
 app.use((err, _req, res, _next) => {               // JSON inválido/corrompido
   console.error(err.message);

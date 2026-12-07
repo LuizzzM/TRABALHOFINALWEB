@@ -1,0 +1,21 @@
+{
+  "name": "tom-music",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "server.js",
+  "engines": { "node": "22.x" },
+  "scripts": {
+    "build": "node scripts/prepare-public.js",
+    "prestart": "node scripts/prepare-public.js",
+    "start": "node server.js",
+    "db:init": "node server/sql/init.js",
+    "test": "node --test test/deploy.test.js",
+    "test:pagamento": "node server/test/testePagamento.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pg": "^8.12.0"
+  }
+}

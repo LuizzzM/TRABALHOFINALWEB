@@ -1,7 +1,6 @@
 // ===== Compra de planos (Pacotes / Ver Pacotes -> Escolher Plano) =====
 (function () {
-  const API = window.location.protocol.startsWith('http') && window.location.port !== '3000'
-    ? 'http://localhost:3000/api' : '/api';
+  const API = '/api'; // Usa o mesmo domínio do site, local ou Vercel.
   const PLANOS = { basico: ['Plano Básico', 79.9], premium: ['Plano Premium', 149.9], pro: ['Plano Pro', 399] };
   const NOMES_METODO = { credito: 'Cartão de Crédito', debito: 'Cartão de Débito', boleto: 'Boleto', pix: 'Pix' };
   const $ = (id) => document.getElementById(id);

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "express",
+  "buildCommand": "npm run build",
+  "rewrites": [
+    { "source": "/pacotes", "destination": "/pacotes.html" },
+    { "source": "/ver-pacotes", "destination": "/pacotes.html" }
+  ]
+}

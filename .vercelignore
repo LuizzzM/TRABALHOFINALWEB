@@ -1,0 +1,12 @@
+.git
+.vscode
+node_modules
+.env
+.env.*
+server/.env
+server/.env.*
+capturas
+README.md
+DEPLOY-VERCEL.md
+test
+server/test
